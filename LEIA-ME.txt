@@ -1,0 +1,19 @@
+APP EFICIÊNCIA DO ELEVADOR
+
+1. Extraia o arquivo ZIP.
+2. Abra o arquivo "eficiencia_elevador.html" no navegador do celular.
+3. O aplicativo funciona sem internet.
+4. Digite a hora do motor e a hora do elevador.
+5. Toque em CALCULAR.
+
+Fórmula:
+Eficiência (%) = Hora do elevador ÷ Hora do motor × 100
+
+Exemplo:
+Motor = 18
+Elevador = 12
+Eficiência = 66,7%
+
+Para transformar em APK:
+Entregue esta pasta para um desenvolvedor Android. Ele pode colocar este arquivo
+dentro de um WebView e gerar o APK.
